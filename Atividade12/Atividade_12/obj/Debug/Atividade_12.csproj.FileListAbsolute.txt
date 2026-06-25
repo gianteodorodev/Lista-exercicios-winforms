@@ -1,0 +1,8 @@
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\obj\Debug\Atividade_12.csprojResolveAssemblyReference.cache
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\obj\Debug\Atividade_12.MainForm.resources
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\obj\Debug\Atividade_12.csproj.GenerateResource.Cache
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\bin\Debug\Atividade_12.exe.config
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\bin\Debug\Atividade_12.exe
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\bin\Debug\Atividade_12.pdb
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\obj\Debug\Atividade_12.exe
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_12\Atividade_12\obj\Debug\Atividade_12.pdb

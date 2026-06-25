@@ -1,0 +1,8 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\bin\Debug\Atividade15.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\bin\Debug\Atividade15.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\bin\Debug\Atividade15.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\obj\Debug\Atividade15.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\obj\Debug\Atividade15.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\obj\Debug\Atividade15.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\obj\Debug\Atividade15.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade15\Atividade15\obj\Debug\Atividade15.pdb

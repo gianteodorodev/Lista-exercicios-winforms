@@ -1,0 +1,8 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\obj\Debug\VerificarParImpar.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\obj\Debug\VerificarParImpar.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\obj\Debug\VerificarParImpar.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\bin\Debug\VerificarParImpar.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\bin\Debug\VerificarParImpar.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\bin\Debug\VerificarParImpar.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\obj\Debug\VerificarParImpar.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\VerificarParImpar\VerificarParImpar\obj\Debug\VerificarParImpar.pdb

@@ -1,0 +1,8 @@
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\bin\Debug\Atividade_20.exe.config
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\bin\Debug\Atividade_20.exe
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\bin\Debug\Atividade_20.pdb
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\obj\Debug\Atividade_20.csprojResolveAssemblyReference.cache
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\obj\Debug\Atividade_20.MainForm.resources
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\obj\Debug\Atividade_20.csproj.GenerateResource.Cache
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\obj\Debug\Atividade_20.exe
+C:\Users\aluno_iot\Documents\SharpDevelop Projects\Atividade_20\Atividade_20\obj\Debug\Atividade_20.pdb

@@ -1,0 +1,10 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\bin\Debug\TelaLogin.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\bin\Debug\TelaLogin.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\bin\Debug\TelaLogin.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.TelaCadastro.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.TelaInicial.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.csprojResolveAssemblyReference.cache

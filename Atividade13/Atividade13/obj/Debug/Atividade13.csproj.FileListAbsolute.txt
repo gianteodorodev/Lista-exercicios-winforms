@@ -1,0 +1,8 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\obj\Debug\Atividade13.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\obj\Debug\Atividade13.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\obj\Debug\Atividade13.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\bin\Debug\Atividade13.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\bin\Debug\Atividade13.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\bin\Debug\Atividade13.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\obj\Debug\Atividade13.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\Atividade13\Atividade13\obj\Debug\Atividade13.pdb
